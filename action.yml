@@ -15,7 +15,7 @@ inputs:
     required: false
   commit-sha:
     description: 'Commit SHA'
-    require: false
+    required: false
   id:
     description: 'Unique identifier for the comment'
     required: true
